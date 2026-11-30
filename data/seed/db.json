@@ -1,0 +1,1381 @@
+{
+ "version": 3,
+ "meId": "you",
+ "people": [
+  {
+   "id": "you",
+   "name": "You",
+   "pfpUrl": "/avatars/you.svg",
+   "isFriend": false
+  },
+  {
+   "id": "ananya",
+   "name": "Ananya",
+   "pfpUrl": "/avatars/ananya.svg",
+   "isFriend": true
+  },
+  {
+   "id": "rohan",
+   "name": "Rohan",
+   "pfpUrl": "/avatars/rohan.svg",
+   "isFriend": true
+  },
+  {
+   "id": "imran",
+   "name": "Imran Qadri",
+   "pfpUrl": "/avatars/imran.svg",
+   "isFriend": false,
+   "trusted": true
+  },
+  {
+   "id": "meera",
+   "name": "Meera Walks",
+   "pfpUrl": "/avatars/meera.svg",
+   "isFriend": false
+  }
+ ],
+ "trails": [
+  {
+   "id": "t-ananya",
+   "ownerId": "ananya",
+   "creatorId": "ananya",
+   "kind": "friend",
+   "title": "Ananya's slow evening loop",
+   "neighborhood": "AECS Layout",
+   "startedAt": "2026-11-22T17:10:00+05:30",
+   "visibility": "intimate",
+   "sharedWith": [
+    "you"
+   ],
+   "hook": "The walk I do when I need to think. A chai cart that knows my order, a tree that drops flowers on 4th B Main, and the park bench where the evening actually starts.",
+   "durationMin": 25,
+   "audioLanguage": "English",
+   "journeysCreated": 6,
+   "path": [
+    [
+     77.71306,
+     12.964141
+    ],
+    [
+     77.714276,
+     12.964358
+    ],
+    [
+     77.713977,
+     12.966015
+    ],
+    [
+     77.714095,
+     12.967591
+    ],
+    [
+     77.715598,
+     12.967483
+    ],
+    [
+     77.715563,
+     12.966397
+    ],
+    [
+     77.715658,
+     12.965605
+    ],
+    [
+     77.716585,
+     12.965776
+    ],
+    [
+     77.71675,
+     12.964796
+    ],
+    [
+     77.717605,
+     12.964889
+    ]
+   ],
+   "momentIds": [
+    "t-ananya-m1",
+    "t-ananya-m2",
+    "t-ananya-m3",
+    "t-ananya-m4"
+   ]
+  },
+  {
+   "id": "t-imran",
+   "ownerId": "imran",
+   "creatorId": "imran",
+   "kind": "creator",
+   "title": "Purani Brookefield, mandir se mandir",
+   "neighborhood": "AECS Layout",
+   "startedAt": "2026-11-15T07:00:00+05:30",
+   "visibility": "public",
+   "hook": "Before the tech parks, these lanes were village roads between two temples. Walk them with me in Hindi and hear what the old residents still remember.",
+   "durationMin": 30,
+   "audioLanguage": "Hindi",
+   "journeysCreated": 14,
+   "path": [
+    [
+     77.71306,
+     12.964141
+    ],
+    [
+     77.713514,
+     12.961677
+    ],
+    [
+     77.713878,
+     12.959599
+    ],
+    [
+     77.716304,
+     12.959837
+    ],
+    [
+     77.717106,
+     12.959667
+    ],
+    [
+     77.71707,
+     12.959132
+    ],
+    [
+     77.720346,
+     12.959456
+    ],
+    [
+     77.720353,
+     12.960723
+    ]
+   ],
+   "momentIds": [
+    "t-imran-m1",
+    "t-imran-m2",
+    "t-imran-m3",
+    "t-imran-m4"
+   ]
+  },
+  {
+   "id": "t-meera",
+   "ownerId": "meera",
+   "creatorId": "meera",
+   "kind": "paid",
+   "title": "Kundalahalli Lake at first light",
+   "neighborhood": "AECS Layout",
+   "startedAt": "2026-11-08T06:00:00+05:30",
+   "visibility": "public",
+   "hook": "Herons, a fisherman who has worked this lake for 30 years, and the one spot where the whole sky sits in the water at 6:20 am. My best dawn walk in Brookefield.",
+   "durationMin": 35,
+   "audioLanguage": "English",
+   "journeysCreated": 22,
+   "priceInr": 49,
+   "path": [
+    [
+     77.718434,
+     12.965484
+    ],
+    [
+     77.719194,
+     12.965229
+    ],
+    [
+     77.719853,
+     12.965267
+    ],
+    [
+     77.720087,
+     12.964629
+    ],
+    [
+     77.720127,
+     12.964571
+    ],
+    [
+     77.721285,
+     12.964057
+    ],
+    [
+     77.721514,
+     12.964005
+    ],
+    [
+     77.722451,
+     12.964056
+    ]
+   ],
+   "momentIds": [
+    "t-meera-m1",
+    "t-meera-m2",
+    "t-meera-m3"
+   ]
+  }
+ ],
+ "moments": [
+  {
+   "id": "t-ananya-m1",
+   "threadId": "t-ananya",
+   "lng": 77.714158,
+   "lat": 12.965012,
+   "at": "2026-11-22T11:44:00.000Z",
+   "placeName": "Chai cart, 4th B Main",
+   "photoUrl": "/media/friend-1.svg",
+   "audioUrl": "/audio/friend-1.m4a",
+   "audioLang": "en-IN",
+   "transcript": "Okay, so this is the chai cart. He sets up around five, and if you come twice he remembers how you take it. I always stand on the left side because that's where the breeze comes from. Get the ginger one. Trust me.",
+   "story": "He's here from five. Ask for less sugar and he'll remember next time."
+  },
+  {
+   "id": "t-ananya-m2",
+   "threadId": "t-ananya",
+   "lng": 77.714032,
+   "lat": 12.966747,
+   "at": "2026-11-22T11:49:00.000Z",
+   "placeName": "The flowering tree, 4th B Main",
+   "photoUrl": "/media/friend-2.svg",
+   "audioUrl": "/audio/friend-2.m4a",
+   "audioLang": "en-IN",
+   "transcript": "Look down. Right now. See all the orange on the road? That's from this tree. In November it just keeps dropping them. I don't know its name, I've never looked it up, and I kind of don't want to.",
+   "story": "In November it drops orange flowers all over the road. Look down, not up."
+  },
+  {
+   "id": "t-ananya-m3",
+   "threadId": "t-ananya",
+   "lng": 77.715571,
+   "lat": 12.96665,
+   "at": "2026-11-22T11:55:00.000Z",
+   "placeName": "AECS Layout Park",
+   "photoUrl": "/media/friend-3.svg",
+   "audioUrl": "/audio/friend-3.m4a",
+   "audioLang": "en-IN",
+   "transcript": "This is the park. Go in through the small gate and take the second bench. Around six, all the uncles start their rounds and someone always has a radio. That's when it feels like the evening has properly started.",
+   "story": "Second bench from the gate. The evening starts here when the walkers come in."
+  },
+  {
+   "id": "t-ananya-m4",
+   "threadId": "t-ananya",
+   "lng": 77.717028,
+   "lat": 12.964826,
+   "at": "2026-11-22T12:02:00.000Z",
+   "placeName": "60th Main Road corner",
+   "photoUrl": "/media/friend-4.svg",
+   "audioUrl": "/audio/friend-4.m4a",
+   "audioLang": "en-IN",
+   "transcript": "And this is my shortcut. The main road is right there, all horns, but this stretch is weirdly quiet. I end every walk here. If you've made it this far, you've basically done my whole evening.",
+   "story": "The shortcut home. The lane is quiet even when the main road isn't."
+  },
+  {
+   "id": "t-imran-m1",
+   "threadId": "t-imran",
+   "lng": 77.713289,
+   "lat": 12.962898,
+   "at": "2026-11-15T01:35:00.000Z",
+   "placeName": "The long road south",
+   "photoUrl": "/media/creator-1.svg",
+   "audioUrl": "/audio/creator-1.m4a",
+   "audioLang": "hi-IN",
+   "transcript": "यह सड़क देखिए। पहले यहाँ बैलगाड़ी चलती थी, कुंदलहल्ली तक। नए घर बन गए, लेकिन सड़क का मोड़ वही पुराना है। ध्यान से देखिए, हर घर थोड़ा तिरछा है।",
+   "story": "This was a cart track to Kundalahalli. The new houses still follow its bend."
+  },
+  {
+   "id": "t-imran-m2",
+   "threadId": "t-imran",
+   "lng": 77.713841,
+   "lat": 12.959811,
+   "at": "2026-11-15T01:41:00.000Z",
+   "placeName": "Lakshmi Narayana Temple Road",
+   "photoUrl": "/media/creator-2.svg",
+   "audioUrl": "/audio/creator-2.m4a",
+   "audioLang": "hi-IN",
+   "transcript": "यह लक्ष्मी नारायण मंदिर रोड है। सुबह सात बजे आरती की आवाज़ यहाँ तक आती है। अगर आप अभी सुनें, तो घंटी की आवाज़ शायद आपको भी सुनाई दे।",
+   "story": "The road is named for the temple. Morning aarti carries all the way down."
+  },
+  {
+   "id": "t-imran-m3",
+   "threadId": "t-imran",
+   "lng": 77.71709,
+   "lat": 12.959431,
+   "at": "2026-11-15T01:48:00.000Z",
+   "placeName": "The old bakery corner",
+   "photoUrl": "/media/creator-3.svg",
+   "audioUrl": "/audio/creator-3.m4a",
+   "audioLang": "hi-IN",
+   "transcript": "यहाँ पास में एक पुरानी अयंगार बेकरी है। चार बजे ताज़ा ब्रेड निकलती है, और पूरी गली में खुशबू फैल जाती है। दिलकुश ज़रूर खाइए।",
+   "story": "An Iyengar bakery has stood near here for decades. Come at four for the fresh batch."
+  },
+  {
+   "id": "t-imran-m4",
+   "threadId": "t-imran",
+   "lng": 77.72035,
+   "lat": 12.9602,
+   "at": "2026-11-15T01:57:00.000Z",
+   "placeName": "Shri Anjaneya Swami Temple",
+   "photoUrl": "/media/creator-4.svg",
+   "audioUrl": "/audio/creator-4.m4a",
+   "audioLang": "hi-IN",
+   "transcript": "और यह दूसरा मंदिर, श्री आंजनेय स्वामी। पुराने लोग कहते हैं कि यह रास्ता एक मंदिर से दूसरे मंदिर तक जाता था। यहाँ पीपल के नीचे थोड़ा रुकिए।",
+   "story": "The second temple. The old route ends here, under the peepal."
+  },
+  {
+   "id": "t-meera-m1",
+   "threadId": "t-meera",
+   "lng": 77.719493,
+   "lat": 12.965246,
+   "at": "2026-11-08T00:36:00.000Z",
+   "placeName": "Shivalayam Street",
+   "photoUrl": "/media/paid-1.svg"
+  },
+  {
+   "id": "t-meera-m2",
+   "threadId": "t-meera",
+   "lng": 77.720087,
+   "lat": 12.964628,
+   "at": "2026-11-08T00:46:00.000Z",
+   "placeName": "Lake edge"
+  },
+  {
+   "id": "t-meera-m3",
+   "threadId": "t-meera",
+   "lng": 77.721465,
+   "lat": 12.964016,
+   "at": "2026-11-08T00:58:00.000Z",
+   "placeName": "Kundalahalli Lake Path"
+  },
+  {
+   "id": "tr-1-m1",
+   "threadId": "tr-1",
+   "lng": 77.718885,
+   "lat": 12.958584,
+   "at": "2026-11-03T11:13:12.109Z",
+   "placeName": "Flowers on a compound wall",
+   "story": "Someone's bougainvillea, spilling onto the road.",
+   "photoUrl": "/media/trace-1.svg"
+  },
+  {
+   "id": "tr-4-m1",
+   "threadId": "tr-4",
+   "lng": 77.718677,
+   "lat": 12.962917,
+   "at": "2026-11-01T17:14:46.118Z",
+   "placeName": "Evening chai",
+   "story": "Two cups, one bench, no hurry.",
+   "photoUrl": "/media/trace-2.svg"
+  },
+  {
+   "id": "tr-7-m1",
+   "threadId": "tr-7",
+   "lng": 77.717812,
+   "lat": 12.961497,
+   "at": "2026-11-28T20:23:39.238Z",
+   "placeName": "Shade on the cross road",
+   "story": "The only shade on this stretch at noon.",
+   "photoUrl": "/media/trace-3.svg"
+  },
+  {
+   "id": "tr-10-m1",
+   "threadId": "tr-10",
+   "lng": 77.719425,
+   "lat": 12.960407,
+   "at": "2026-11-25T02:53:54.808Z",
+   "placeName": "Festival lights",
+   "story": "Strung across the lane since Diwali. Nobody's taken them down.",
+   "photoUrl": "/media/trace-4.svg"
+  },
+  {
+   "id": "tr-13-m1",
+   "threadId": "tr-13",
+   "lng": 77.716648,
+   "lat": 12.965363,
+   "at": "2026-11-27T14:27:33.558Z",
+   "placeName": "Sunset over the rooftops",
+   "story": "From here you can see the sky go orange behind the water tank.",
+   "photoUrl": "/media/trace-5.svg"
+  },
+  {
+   "id": "tr-16-m1",
+   "threadId": "tr-16",
+   "lng": 77.719367,
+   "lat": 12.967268,
+   "at": "2026-11-06T01:18:25.643Z",
+   "placeName": "Quiet corner",
+   "story": "Kids play cricket here every Sunday at 7.",
+   "photoUrl": "/media/trace-6.svg"
+  },
+  {
+   "id": "tr-19-m1",
+   "threadId": "tr-19",
+   "lng": 77.71488,
+   "lat": 12.966847,
+   "at": "2026-11-24T05:21:11.684Z",
+   "placeName": "Flowers on a compound wall",
+   "story": "Someone's bougainvillea, spilling onto the road.",
+   "photoUrl": "/media/trace-1.svg"
+  },
+  {
+   "id": "tr-22-m1",
+   "threadId": "tr-22",
+   "lng": 77.709289,
+   "lat": 12.961253,
+   "at": "2026-11-16T01:03:28.998Z",
+   "placeName": "Evening chai",
+   "story": "Two cups, one bench, no hurry.",
+   "photoUrl": "/media/trace-2.svg"
+  },
+  {
+   "id": "tr-25-m1",
+   "threadId": "tr-25",
+   "lng": 77.716327,
+   "lat": 12.962831,
+   "at": "2026-11-11T15:52:09.956Z",
+   "placeName": "Shade on the cross road",
+   "story": "The only shade on this stretch at noon.",
+   "photoUrl": "/media/trace-3.svg"
+  },
+  {
+   "id": "tr-28-m1",
+   "threadId": "tr-28",
+   "lng": 77.722166,
+   "lat": 12.96385,
+   "at": "2026-11-21T02:54:40.851Z",
+   "placeName": "Festival lights",
+   "story": "Strung across the lane since Diwali. Nobody's taken them down.",
+   "photoUrl": "/media/trace-4.svg"
+  },
+  {
+   "id": "tr-31-m1",
+   "threadId": "tr-31",
+   "lng": 77.717729,
+   "lat": 12.964406,
+   "at": "2026-11-13T12:38:18.348Z",
+   "placeName": "Sunset over the rooftops",
+   "story": "From here you can see the sky go orange behind the water tank.",
+   "photoUrl": "/media/trace-5.svg"
+  },
+  {
+   "id": "tr-34-m1",
+   "threadId": "tr-34",
+   "lng": 77.721039,
+   "lat": 12.966368,
+   "at": "2026-11-23T12:43:14.909Z",
+   "placeName": "Quiet corner",
+   "story": "Kids play cricket here every Sunday at 7.",
+   "photoUrl": "/media/trace-6.svg"
+  },
+  {
+   "id": "tr-37-m1",
+   "threadId": "tr-37",
+   "lng": 77.718608,
+   "lat": 12.96015,
+   "at": "2026-11-01T12:49:29.824Z",
+   "placeName": "Flowers on a compound wall",
+   "story": "Someone's bougainvillea, spilling onto the road.",
+   "photoUrl": "/media/trace-1.svg"
+  },
+  {
+   "id": "tr-40-m1",
+   "threadId": "tr-40",
+   "lng": 77.721932,
+   "lat": 12.957505,
+   "at": "2026-11-27T18:21:00.244Z",
+   "placeName": "Evening chai",
+   "story": "Two cups, one bench, no hurry.",
+   "photoUrl": "/media/trace-2.svg"
+  }
+ ],
+ "traces": [
+  {
+   "id": "tr-1",
+   "path": [
+    [
+     77.717701,
+     12.958642
+    ],
+    [
+     77.718885,
+     12.958584
+    ]
+   ],
+   "sampleMomentId": "tr-1-m1"
+  },
+  {
+   "id": "tr-2",
+   "path": [
+    [
+     77.714396,
+     12.97038
+    ],
+    [
+     77.714435,
+     12.970612
+    ],
+    [
+     77.714469,
+     12.971274
+    ],
+    [
+     77.714516,
+     12.971329
+    ],
+    [
+     77.714763,
+     12.971316
+    ]
+   ]
+  },
+  {
+   "id": "tr-3",
+   "path": [
+    [
+     77.71238,
+     12.970222
+    ],
+    [
+     77.710562,
+     12.969718
+    ]
+   ]
+  },
+  {
+   "id": "tr-4",
+   "path": [
+    [
+     77.717446,
+     12.963265
+    ],
+    [
+     77.718677,
+     12.962917
+    ]
+   ],
+   "sampleMomentId": "tr-4-m1"
+  },
+  {
+   "id": "tr-5",
+   "path": [
+    [
+     77.713175,
+     12.9651
+    ],
+    [
+     77.712983,
+     12.966125
+    ]
+   ]
+  },
+  {
+   "id": "tr-6",
+   "path": [
+    [
+     77.714679,
+     12.959921
+    ],
+    [
+     77.714867,
+     12.958989
+    ],
+    [
+     77.714924,
+     12.958997
+    ],
+    [
+     77.715174,
+     12.958301
+    ]
+   ]
+  },
+  {
+   "id": "tr-7",
+   "path": [
+    [
+     77.717396,
+     12.961634
+    ],
+    [
+     77.71782,
+     12.961593
+    ],
+    [
+     77.717812,
+     12.961497
+    ],
+    [
+     77.71739,
+     12.961526
+    ]
+   ],
+   "sampleMomentId": "tr-7-m1"
+  },
+  {
+   "id": "tr-8",
+   "path": [
+    [
+     77.718065,
+     12.963911
+    ],
+    [
+     77.718302,
+     12.963624
+    ],
+    [
+     77.718453,
+     12.963564
+    ],
+    [
+     77.71865,
+     12.963536
+    ],
+    [
+     77.718679,
+     12.963476
+    ],
+    [
+     77.719165,
+     12.963391
+    ],
+    [
+     77.719523,
+     12.963258
+    ],
+    [
+     77.719857,
+     12.963086
+    ],
+    [
+     77.720002,
+     12.963591
+    ],
+    [
+     77.719997,
+     12.963796
+    ],
+    [
+     77.719833,
+     12.963873
+    ],
+    [
+     77.719951,
+     12.96409
+    ],
+    [
+     77.719932,
+     12.964596
+    ],
+    [
+     77.719951,
+     12.964631
+    ]
+   ]
+  },
+  {
+   "id": "tr-9",
+   "path": [
+    [
+     77.710519,
+     12.967689
+    ],
+    [
+     77.713361,
+     12.968066
+    ]
+   ]
+  },
+  {
+   "id": "tr-10",
+   "path": [
+    [
+     77.71934,
+     12.959506
+    ],
+    [
+     77.719425,
+     12.960407
+    ]
+   ],
+   "sampleMomentId": "tr-10-m1"
+  },
+  {
+   "id": "tr-11",
+   "path": [
+    [
+     77.721951,
+     12.966992
+    ],
+    [
+     77.722061,
+     12.967046
+    ],
+    [
+     77.724506,
+     12.96693
+    ]
+   ]
+  },
+  {
+   "id": "tr-12",
+   "path": [
+    [
+     77.714808,
+     12.960689
+    ],
+    [
+     77.714373,
+     12.963016
+    ]
+   ]
+  },
+  {
+   "id": "tr-13",
+   "path": [
+    [
+     77.714178,
+     12.96491
+    ],
+    [
+     77.716648,
+     12.965363
+    ]
+   ],
+   "sampleMomentId": "tr-13-m1"
+  },
+  {
+   "id": "tr-14",
+   "path": [
+    [
+     77.717524,
+     12.963381
+    ],
+    [
+     77.718799,
+     12.963
+    ]
+   ]
+  },
+  {
+   "id": "tr-15",
+   "path": [
+    [
+     77.711088,
+     12.971374
+    ],
+    [
+     77.710914,
+     12.971476
+    ],
+    [
+     77.710905,
+     12.971863
+    ],
+    [
+     77.709872,
+     12.971817
+    ],
+    [
+     77.709676,
+     12.971493
+    ],
+    [
+     77.70968,
+     12.971229
+    ],
+    [
+     77.709655,
+     12.971173
+    ]
+   ]
+  },
+  {
+   "id": "tr-16",
+   "path": [
+    [
+     77.719173,
+     12.967325
+    ],
+    [
+     77.719367,
+     12.967268
+    ],
+    [
+     77.719549,
+     12.967911
+    ]
+   ],
+   "sampleMomentId": "tr-16-m1"
+  },
+  {
+   "id": "tr-17",
+   "path": [
+    [
+     77.718485,
+     12.957303
+    ],
+    [
+     77.718607,
+     12.958598
+    ]
+   ]
+  },
+  {
+   "id": "tr-18",
+   "path": [
+    [
+     77.717378,
+     12.9636
+    ],
+    [
+     77.71734,
+     12.963502
+    ],
+    [
+     77.717308,
+     12.963494
+    ],
+    [
+     77.716608,
+     12.963708
+    ],
+    [
+     77.716593,
+     12.963609
+    ]
+   ]
+  },
+  {
+   "id": "tr-19",
+   "path": [
+    [
+     77.715572,
+     12.967288
+    ],
+    [
+     77.715485,
+     12.966461
+    ],
+    [
+     77.715414,
+     12.966415
+    ],
+    [
+     77.714887,
+     12.966456
+    ],
+    [
+     77.714852,
+     12.96649
+    ],
+    [
+     77.71488,
+     12.966847
+    ],
+    [
+     77.715176,
+     12.966823
+    ],
+    [
+     77.715183,
+     12.966934
+    ],
+    [
+     77.714886,
+     12.966959
+    ],
+    [
+     77.714899,
+     12.967241
+    ],
+    [
+     77.714932,
+     12.967282
+    ]
+   ],
+   "sampleMomentId": "tr-19-m1"
+  },
+  {
+   "id": "tr-20",
+   "path": [
+    [
+     77.712481,
+     12.970498
+    ],
+    [
+     77.714258,
+     12.970545
+    ]
+   ]
+  },
+  {
+   "id": "tr-21",
+   "path": [
+    [
+     77.711334,
+     12.962454
+    ],
+    [
+     77.711485,
+     12.961638
+    ]
+   ]
+  },
+  {
+   "id": "tr-22",
+   "path": [
+    [
+     77.712583,
+     12.96183
+    ],
+    [
+     77.709289,
+     12.961253
+    ]
+   ],
+   "sampleMomentId": "tr-22-m1"
+  },
+  {
+   "id": "tr-23",
+   "path": [
+    [
+     77.717815,
+     12.969414
+    ],
+    [
+     77.717691,
+     12.968603
+    ],
+    [
+     77.717548,
+     12.968614
+    ]
+   ]
+  },
+  {
+   "id": "tr-24",
+   "path": [
+    [
+     77.717362,
+     12.97118
+    ],
+    [
+     77.717297,
+     12.970376
+    ],
+    [
+     77.717256,
+     12.9703
+    ]
+   ]
+  },
+  {
+   "id": "tr-25",
+   "path": [
+    [
+     77.716982,
+     12.962724
+    ],
+    [
+     77.716327,
+     12.962831
+    ],
+    [
+     77.716246,
+     12.961981
+    ]
+   ],
+   "sampleMomentId": "tr-25-m1"
+  },
+  {
+   "id": "tr-26",
+   "path": [
+    [
+     77.724502,
+     12.96685
+    ],
+    [
+     77.722077,
+     12.966947
+    ],
+    [
+     77.721951,
+     12.966992
+    ]
+   ]
+  },
+  {
+   "id": "tr-27",
+   "path": [
+    [
+     77.709725,
+     12.964412
+    ],
+    [
+     77.708654,
+     12.964233
+    ]
+   ]
+  },
+  {
+   "id": "tr-28",
+   "path": [
+    [
+     77.720239,
+     12.962883
+    ],
+    [
+     77.720836,
+     12.962646
+    ],
+    [
+     77.72152,
+     12.962549
+    ],
+    [
+     77.722242,
+     12.962562
+    ],
+    [
+     77.72243,
+     12.962676
+    ],
+    [
+     77.722432,
+     12.96304
+    ],
+    [
+     77.722387,
+     12.963108
+    ],
+    [
+     77.722307,
+     12.963146
+    ],
+    [
+     77.722215,
+     12.963809
+    ],
+    [
+     77.722166,
+     12.96385
+    ],
+    [
+     77.721783,
+     12.963819
+    ],
+    [
+     77.721367,
+     12.963848
+    ],
+    [
+     77.720851,
+     12.963986
+    ],
+    [
+     77.720069,
+     12.964483
+    ],
+    [
+     77.719842,
+     12.964789
+    ],
+    [
+     77.719523,
+     12.964934
+    ],
+    [
+     77.719203,
+     12.965014
+    ],
+    [
+     77.718583,
+     12.965068
+    ],
+    [
+     77.718392,
+     12.965128
+    ]
+   ],
+   "sampleMomentId": "tr-28-m1"
+  },
+  {
+   "id": "tr-29",
+   "path": [
+    [
+     77.71626,
+     12.960013
+    ],
+    [
+     77.716201,
+     12.960028
+    ],
+    [
+     77.714679,
+     12.959921
+    ]
+   ]
+  },
+  {
+   "id": "tr-30",
+   "path": [
+    [
+     77.714467,
+     12.960637
+    ],
+    [
+     77.714051,
+     12.962959
+    ]
+   ]
+  },
+  {
+   "id": "tr-31",
+   "path": [
+    [
+     77.716172,
+     12.964122
+    ],
+    [
+     77.717729,
+     12.964406
+    ],
+    [
+     77.717952,
+     12.964372
+    ]
+   ],
+   "sampleMomentId": "tr-31-m1"
+  },
+  {
+   "id": "tr-32",
+   "path": [
+    [
+     77.718525,
+     12.959069
+    ],
+    [
+     77.718739,
+     12.961734
+    ]
+   ]
+  },
+  {
+   "id": "tr-33",
+   "path": [
+    [
+     77.716382,
+     12.959826
+    ],
+    [
+     77.71687,
+     12.959833
+    ],
+    [
+     77.716838,
+     12.959504
+    ],
+    [
+     77.716278,
+     12.959506
+    ]
+   ]
+  },
+  {
+   "id": "tr-34",
+   "path": [
+    [
+     77.721701,
+     12.9662
+    ],
+    [
+     77.721659,
+     12.966222
+    ],
+    [
+     77.721558,
+     12.966031
+    ],
+    [
+     77.721421,
+     12.966083
+    ],
+    [
+     77.721449,
+     12.966164
+    ],
+    [
+     77.721038,
+     12.966126
+    ],
+    [
+     77.721039,
+     12.966368
+    ],
+    [
+     77.721301,
+     12.966424
+    ],
+    [
+     77.721338,
+     12.966703
+    ],
+    [
+     77.72166,
+     12.966666
+    ],
+    [
+     77.721593,
+     12.966418
+    ],
+    [
+     77.721659,
+     12.966222
+    ]
+   ],
+   "sampleMomentId": "tr-34-m1"
+  },
+  {
+   "id": "tr-35",
+   "path": [
+    [
+     77.714552,
+     12.968774
+    ],
+    [
+     77.71464,
+     12.969304
+    ],
+    [
+     77.715045,
+     12.96928
+    ]
+   ]
+  },
+  {
+   "id": "tr-36",
+   "path": [
+    [
+     77.712481,
+     12.969966
+    ],
+    [
+     77.710997,
+     12.969536
+    ],
+    [
+     77.710541,
+     12.969435
+    ]
+   ]
+  },
+  {
+   "id": "tr-37",
+   "path": [
+    [
+     77.717148,
+     12.960251
+    ],
+    [
+     77.718608,
+     12.96015
+    ]
+   ],
+   "sampleMomentId": "tr-37-m1"
+  },
+  {
+   "id": "tr-38",
+   "path": [
+    [
+     77.718714,
+     12.961232
+    ],
+    [
+     77.72039,
+     12.961062
+    ]
+   ]
+  },
+  {
+   "id": "tr-39",
+   "path": [
+    [
+     77.716705,
+     12.961688
+    ],
+    [
+     77.716388,
+     12.961691
+    ],
+    [
+     77.715339,
+     12.961524
+    ]
+   ]
+  },
+  {
+   "id": "tr-40",
+   "path": [
+    [
+     77.721998,
+     12.958917
+    ],
+    [
+     77.721932,
+     12.957505
+    ]
+   ],
+   "sampleMomentId": "tr-40-m1"
+  }
+ ],
+ "journeys": [],
+ "demoPastThread": false,
+ "pastThread": {
+  "id": "j-past",
+  "trailId": "t-ananya",
+  "startedAt": "2026-11-28T17:20:00+05:30",
+  "endedAt": "2026-11-28T17:48:00+05:30",
+  "distanceM": 1177,
+  "path": [
+   [
+    77.71306,
+    12.964141
+   ],
+   [
+    77.714276,
+    12.964358
+   ],
+   [
+    77.713977,
+    12.966015
+   ],
+   [
+    77.714095,
+    12.967591
+   ],
+   [
+    77.715598,
+    12.967483
+   ],
+   [
+    77.715563,
+    12.966397
+   ],
+   [
+    77.715658,
+    12.965605
+   ],
+   [
+    77.716585,
+    12.965776
+   ],
+   [
+    77.71675,
+    12.964796
+   ],
+   [
+    77.717605,
+    12.964889
+   ]
+  ],
+  "outcomes": {
+   "t-ananya-m1": "heard",
+   "t-ananya-m2": "heard",
+   "t-ananya-m3": "skipped",
+   "t-ananya-m4": "heard"
+  },
+  "captureIds": []
+ }
+}
