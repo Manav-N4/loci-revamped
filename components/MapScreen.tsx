@@ -8,7 +8,6 @@ import { chime, playMoment, stopAll } from "@/lib/sound";
 import { useWalk } from "@/lib/useWalk";
 import type { LatLng, Moment, Trace, Trail } from "@/lib/types";
 import InstantPhoto from "./InstantPhoto";
-import Mascot from "./Mascot";
 
 export type TrailView = Trail & { moments: Moment[]; locked: boolean };
 
@@ -360,7 +359,6 @@ export default function MapScreen({
   const [yx, yy] = project(you);
   const ev = w.event;
   const evMoment = ev && ev.type !== "complete" ? walkTrail?.moments[ev.idx] : undefined;
-  const mascotState = ev && ev.type !== "complete" ? "found" : walkTrail && !w.playing ? "quiet" : "idle";
   const shownTrail = walkTrail ?? selected;
 
   return (
@@ -634,15 +632,6 @@ export default function MapScreen({
         )}
       </AnimatePresence>
 
-      {/* mascot at the edge */}
-      <motion.div
-        className="pointer-events-none absolute left-2"
-        style={{ bottom: walkTrail ? 150 : 24 }}
-        animate={{ y: mascotState === "found" ? 0 : 26, opacity: walkTrail ? 1 : 0.9 }}
-        transition={{ type: "spring", stiffness: 200, damping: 16 }}
-      >
-        <Mascot state={mascotState} size={58} />
-      </motion.div>
 
       {/* capture button */}
       <input ref={fileRef} type="file" accept="image/*" capture="environment" className="hidden" onChange={onPhoto} />
@@ -764,8 +753,7 @@ export default function MapScreen({
         {/* ---- completion ---- */}
         {walkTrail && done && (
           <Sheet key="done">
-            <div className="flex items-start gap-3">
-              <Mascot state="found" size={52} />
+            <div>
               <div>
                 <p className="text-[17px] font-semibold leading-snug">You walked {walkTrail.creator.name.split(" ")[0]}&apos;s trail.</p>
                 <p className="mt-1 text-sm text-ink-soft">
@@ -878,8 +866,10 @@ function HookCard({ t, onWalk, onClose }: { t: TrailView; onWalk: () => void; on
             <path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" />
           </svg>
           <span className="flex-1">The rest is locked · ₹{t.priceInr}</span>
-          <span className="text-[11px]">payments in the full build</span>
         </div>
+      ) : null}
+      {t.locked ? (
+        <button className="mt-3 w-full rounded-full bg-ink py-3 text-sm font-semibold text-parchment">Unlock · ₹{t.priceInr}</button>
       ) : (
         <button onClick={onWalk} className="mt-4 w-full rounded-full bg-thread py-3 text-sm font-semibold text-white">
           Walk this trail

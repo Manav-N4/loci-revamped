@@ -1,6 +1,5 @@
 import Link from "next/link";
 import InstantPhoto from "@/components/InstantPhoto";
-import Mascot from "@/components/Mascot";
 import SuggestionCard from "@/components/SuggestionCard";
 import ThreadSketch from "@/components/ThreadSketch";
 import { mascotLine, relDay } from "@/lib/mascot";
@@ -43,9 +42,8 @@ export default function Home() {
             </div>
             <div className="mt-2 text-[15px] font-semibold">{trail ? trail.title : h.lastCaptures[0]?.placeName ?? "AECS Layout"}</div>
             <div className="text-xs text-ink-soft">{relDay(j.endedAt || j.startedAt).replace(/^on /, "")}</div>
-            <div className="mt-3 flex items-end gap-2">
-              <Mascot state="idle" size={44} />
-              <p className="mb-1 flex-1 rounded-2xl rounded-bl-sm bg-parchment-deep px-3 py-2 text-[13px] leading-snug">
+            <div className="mt-3">
+              <p className="text-[13px] leading-snug text-ink">
                 {mascotLine(j, {
                   creatorFirstName: trail?.creator.name.split(" ")[0],
                   totalMoments: h.lastTrailMoments.length,
@@ -56,9 +54,8 @@ export default function Home() {
             </div>
           </Link>
         ) : (
-          <div className="flex items-end gap-3 rounded-3xl bg-[#fbf6ec] p-5 shadow-[0_8px_24px_-14px_rgba(59,47,37,0.5)]">
-            <Mascot state="idle" size={56} />
-            <div className="pb-1">
+          <div className="rounded-3xl bg-[#fbf6ec] p-5 shadow-[0_8px_24px_-14px_rgba(59,47,37,0.5)]">
+            <div>
               <p className="text-[15px] font-semibold leading-snug">Your first trail starts whenever you&apos;re ready.</p>
               <p className="mt-1 text-xs text-ink-soft">What you hear and what you leave becomes your thread.</p>
             </div>

@@ -8,3 +8,5 @@ loci-kit
 .claude
 Dockerfile
 docker-compose.yml
+public/audio/*.mp4
+public/media/*.jpeg

@@ -1,5 +1,5 @@
 {
- "version": 3,
+ "version": 5,
  "meId": "you",
  "people": [
   {
@@ -9,15 +9,9 @@
    "isFriend": false
   },
   {
-   "id": "ananya",
-   "name": "Ananya",
+   "id": "gayatri",
+   "name": "Gayatri",
    "pfpUrl": "/avatars/ananya.svg",
-   "isFriend": true
-  },
-  {
-   "id": "rohan",
-   "name": "Rohan",
-   "pfpUrl": "/avatars/rohan.svg",
    "isFriend": true
   },
   {
@@ -36,75 +30,63 @@
  ],
  "trails": [
   {
-   "id": "t-ananya",
-   "ownerId": "ananya",
-   "creatorId": "ananya",
+   "id": "t-gayatri",
+   "ownerId": "gayatri",
+   "creatorId": "gayatri",
    "kind": "friend",
-   "title": "Ananya's slow evening loop",
+   "title": "Gayatri's food stops",
    "neighborhood": "AECS Layout",
-   "startedAt": "2026-11-22T17:10:00+05:30",
+   "startedAt": "2026-11-29T18:00:00+05:30",
    "visibility": "intimate",
    "sharedWith": [
     "you"
    ],
-   "hook": "The walk I do when I need to think. A chai cart that knows my order, a tree that drops flowers on 4th B Main, and the park bench where the evening actually starts.",
-   "durationMin": 25,
+   "hook": "Four places Gayatri keeps going back to, one street apart: Aahara Bhavan, Asha Tiffins, Midas Touch and India Sweet House. Each one in her own voice.",
+   "durationMin": 10,
    "audioLanguage": "English",
    "journeysCreated": 6,
    "path": [
     [
-     77.71306,
-     12.964141
+     77.718182,
+     12.964831
+    ],
+    [
+     77.717781,
+     12.964886
+    ],
+    [
+     77.717764,
+     12.964869
+    ],
+    [
+     77.717605,
+     12.964889
+    ],
+    [
+     77.717178,
+     12.96486
     ],
     [
      77.714276,
      12.964358
     ],
     [
-     77.713977,
-     12.966015
-    ],
-    [
-     77.714095,
-     12.967591
-    ],
-    [
-     77.715598,
-     12.967483
-    ],
-    [
-     77.715563,
-     12.966397
-    ],
-    [
-     77.715658,
-     12.965605
-    ],
-    [
-     77.716585,
-     12.965776
-    ],
-    [
-     77.71675,
-     12.964796
-    ],
-    [
-     77.717605,
-     12.964889
+     77.71306,
+     12.964141
     ]
    ],
    "momentIds": [
-    "t-ananya-m1",
-    "t-ananya-m2",
-    "t-ananya-m3",
-    "t-ananya-m4"
+    "t-gayatri-ab",
+    "t-gayatri-at",
+    "t-gayatri-mt",
+    "t-gayatri-ish"
    ]
   },
   {
    "id": "t-imran",
    "ownerId": "imran",
    "creatorId": "imran",
-   "kind": "creator",
+   "kind": "paid",
    "title": "Purani Brookefield, mandir se mandir",
    "neighborhood": "AECS Layout",
    "startedAt": "2026-11-15T07:00:00+05:30",
@@ -152,7 +134,8 @@
     "t-imran-m2",
     "t-imran-m3",
     "t-imran-m4"
-   ]
+   ],
+   "priceInr": 79
   },
   {
    "id": "t-meera",
@@ -211,56 +194,56 @@
  ],
  "moments": [
   {
-   "id": "t-ananya-m1",
-   "threadId": "t-ananya",
-   "lng": 77.714158,
-   "lat": 12.965012,
-   "at": "2026-11-22T11:44:00.000Z",
-   "placeName": "Chai cart, 4th B Main",
-   "photoUrl": "/media/friend-1.svg",
-   "audioUrl": "/audio/friend-1.m4a",
+   "id": "t-gayatri-ab",
+   "threadId": "t-gayatri",
+   "lng": 77.717605,
+   "lat": 12.964889,
+   "at": "2026-11-29T12:30:00.000Z",
+   "placeName": "Aahara Bhavan",
+   "photoUrl": "/media/ab.jpg",
+   "audioUrl": "/audio/ab.m4a",
    "audioLang": "en-IN",
-   "transcript": "Okay, so this is the chai cart. He sets up around five, and if you come twice he remembers how you take it. I always stand on the left side because that's where the breeze comes from. Get the ginger one. Trust me.",
-   "story": "He's here from five. Ask for less sugar and he'll remember next time."
+   "transcript": "",
+   "story": ""
   },
   {
-   "id": "t-ananya-m2",
-   "threadId": "t-ananya",
-   "lng": 77.714032,
-   "lat": 12.966747,
-   "at": "2026-11-22T11:49:00.000Z",
-   "placeName": "The flowering tree, 4th B Main",
-   "photoUrl": "/media/friend-2.svg",
-   "audioUrl": "/audio/friend-2.m4a",
+   "id": "t-gayatri-at",
+   "threadId": "t-gayatri",
+   "lng": 77.716509,
+   "lat": 12.964744,
+   "at": "2026-11-29T12:36:00.000Z",
+   "placeName": "Asha Tiffins",
+   "photoUrl": "/media/at.jpg",
+   "audioUrl": "/audio/at.m4a",
    "audioLang": "en-IN",
-   "transcript": "Look down. Right now. See all the orange on the road? That's from this tree. In November it just keeps dropping them. I don't know its name, I've never looked it up, and I kind of don't want to.",
-   "story": "In November it drops orange flowers all over the road. Look down, not up."
+   "transcript": "",
+   "story": ""
   },
   {
-   "id": "t-ananya-m3",
-   "threadId": "t-ananya",
-   "lng": 77.715571,
-   "lat": 12.96665,
-   "at": "2026-11-22T11:55:00.000Z",
-   "placeName": "AECS Layout Park",
-   "photoUrl": "/media/friend-3.svg",
-   "audioUrl": "/audio/friend-3.m4a",
+   "id": "t-gayatri-mt",
+   "threadId": "t-gayatri",
+   "lng": 77.714276,
+   "lat": 12.964358,
+   "at": "2026-11-29T12:42:00.000Z",
+   "placeName": "Midas Touch",
+   "photoUrl": "/media/mt.jpg",
+   "audioUrl": "/audio/mt.m4a",
    "audioLang": "en-IN",
-   "transcript": "This is the park. Go in through the small gate and take the second bench. Around six, all the uncles start their rounds and someone always has a radio. That's when it feels like the evening has properly started.",
-   "story": "Second bench from the gate. The evening starts here when the walkers come in."
+   "transcript": "",
+   "story": ""
   },
   {
-   "id": "t-ananya-m4",
-   "threadId": "t-ananya",
-   "lng": 77.717028,
-   "lat": 12.964826,
-   "at": "2026-11-22T12:02:00.000Z",
-   "placeName": "60th Main Road corner",
-   "photoUrl": "/media/friend-4.svg",
-   "audioUrl": "/audio/friend-4.m4a",
+   "id": "t-gayatri-ish",
+   "threadId": "t-gayatri",
+   "lng": 77.71306,
+   "lat": 12.964141,
+   "at": "2026-11-29T12:48:00.000Z",
+   "placeName": "India Sweet House, inside Ratnadeep",
+   "photoUrl": "/media/ish.jpg",
+   "audioUrl": "/audio/ish.m4a",
    "audioLang": "en-IN",
-   "transcript": "And this is my shortcut. The main road is right there, all horns, but this stretch is weirdly quiet. I end every walk here. If you've made it this far, you've basically done my whole evening.",
-   "story": "The shortcut home. The lane is quiet even when the main road isn't."
+   "transcript": "",
+   "story": ""
   },
   {
    "id": "t-imran-m1",
@@ -1321,61 +1304,5 @@
   }
  ],
  "journeys": [],
- "demoPastThread": false,
- "pastThread": {
-  "id": "j-past",
-  "trailId": "t-ananya",
-  "startedAt": "2026-11-28T17:20:00+05:30",
-  "endedAt": "2026-11-28T17:48:00+05:30",
-  "distanceM": 1177,
-  "path": [
-   [
-    77.71306,
-    12.964141
-   ],
-   [
-    77.714276,
-    12.964358
-   ],
-   [
-    77.713977,
-    12.966015
-   ],
-   [
-    77.714095,
-    12.967591
-   ],
-   [
-    77.715598,
-    12.967483
-   ],
-   [
-    77.715563,
-    12.966397
-   ],
-   [
-    77.715658,
-    12.965605
-   ],
-   [
-    77.716585,
-    12.965776
-   ],
-   [
-    77.71675,
-    12.964796
-   ],
-   [
-    77.717605,
-    12.964889
-   ]
-  ],
-  "outcomes": {
-   "t-ananya-m1": "heard",
-   "t-ananya-m2": "heard",
-   "t-ananya-m3": "skipped",
-   "t-ananya-m4": "heard"
-  },
-  "captureIds": []
- }
+ "demoPastThread": false
 }
