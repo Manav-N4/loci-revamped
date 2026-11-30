@@ -43,7 +43,7 @@ export function latestJourney(db: DB): Journey | null {
 
 export function homeData() {
   const db = readDB();
-  const walked = new Set(db.journeys.map((j) => j.trailId).filter(Boolean));
+  const walked = new Set(db.journeys.filter((j) => j.endedAt).map((j) => j.trailId).filter(Boolean));
   const ranked = db.trails
     .filter((t) => !walked.has(t.id))
     .sort((a, b) => KIND_RANK(a, db) - KIND_RANK(b, db) || b.journeysCreated - a.journeysCreated);
@@ -52,6 +52,10 @@ export function homeData() {
   return {
     neighborhood: "AECS Layout",
     lastThread: last,
+    lastCaptures: last ? db.moments.filter((m) => last.captureIds.includes(m.id)) : [],
+    lastTrailMoments: last?.trailId
+      ? trailMoments(db, db.trails.find((t) => t.id === last.trailId)!)
+      : [],
     lastThreadTrail: last?.trailId ? toTrail(db, db.trails.find((t) => t.id === last.trailId)!) : null,
     suggestion: first ?? null,
     more: more.slice(0, 3),

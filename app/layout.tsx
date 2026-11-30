@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import IntroCard from "@/components/IntroCard";
 
 export const metadata: Metadata = {
   title: "LOCI",
@@ -17,7 +18,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <body>
-        <main className="phone">{children}</main>
+        <main className="phone">
+          {children}
+          <IntroCard />
+        </main>
       </body>
     </html>
   );

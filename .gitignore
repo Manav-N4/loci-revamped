@@ -16,3 +16,4 @@ next-env.d.ts
 .DS_Store
 npm-debug.log*
 CLAUDE.md
+AGENTS.md

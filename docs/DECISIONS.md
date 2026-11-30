@@ -14,3 +14,12 @@ Product and build choices not spelled out in CLAUDE.md.
 - **Place names in moments use public landmarks** (parks, temples, named roads). Businesses are described generically ("a chai cart", "an old Iyengar bakery") so no real shop is put into fictional quotes.
 - **Paid trail API** returns only place name, location and the first instant for each moment. Story, audio and transcript stay server-side.
 - **About 1 in 3 traces carries a sample moment.** That's enough to reward tapping, without turning the map into a feed.
+- **The walker pauses at each trigger.** Approaching waits for Listen or Keep walking, and arriving waits for Keep walking. At 20x you would otherwise pass a moment before you could choose. Listening resumes the walk, so you arrive while the note plays.
+- **Triggers use distance along the trail, not straight-line distance.** Each frame stops at the 80 m and 25 m thresholds, so every trigger fires once and in order, even at 20x or after "Skip to next moment".
+- **The base map renders on the server** (roughjs for main/street roads, plain paths + displacement filter for small streets, a wave pattern on water). Footpaths, POIs and landmark sketches are left out for restraint. `roughjs` and the GeoJSON never reach the client.
+- **Trails that start at the same corner fan their pfp markers apart**, so each face stays tappable. Ananya and Imran share an origin.
+- **A journey is created lazily**: on your first capture, or when a walk completes. Abandoned walks with nothing captured leave no record. Only finished walks (`endedAt`) remove a trail from suggestions.
+- **Captures are named after the nearest named OSM street** ("near 4th B Main Road"), computed server-side.
+- **Voice notes keep the browser's real MIME type** (`audio/webm;codecs=opus` on Chrome, `audio/mp4` on Safari). The media route serves that type and supports byte ranges for Safari playback.
+- **Sarvam is not called in this build.** Voice notes show "Transcript · key not set", or "Transcription available with key" when `SARVAM_API_KEY` is set.
+- **The first-open card is global** (in the layout) and remembered in `localStorage`.

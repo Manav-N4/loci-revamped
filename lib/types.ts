@@ -20,6 +20,9 @@ export type Moment = {
   audioLang?: string;
   transcript?: string;
   story?: string;
+  /** Your own captures only. */
+  kind?: "photo" | "voice";
+  audioMime?: string;
 };
 
 export type Visibility = "private" | "intimate" | "public";
