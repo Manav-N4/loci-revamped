@@ -1,0 +1,18 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+
+# local data store (Docker uses the /data volume)
+.data/
+
+# env and secrets
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+.DS_Store
+npm-debug.log*
+CLAUDE.md
