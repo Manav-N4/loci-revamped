@@ -1,0 +1,11 @@
+services:
+  loci:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      - SARVAM_API_KEY=${SARVAM_API_KEY:-}
+    volumes:
+      - loci-data:/data
+volumes:
+  loci-data:

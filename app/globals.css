@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+@theme {
+  --color-parchment: #f4ecdd;
+  --color-parchment-deep: #efe4cf;
+  --color-ink: #3b2f25;
+  --color-ink-soft: #7a6a58;
+  --color-thread: #c8643b;
+  --color-amber: #d98e3a;
+  --font-sans: ui-rounded, "SF Pro Rounded", "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-hand: "Bradley Hand", "Segoe Print", "Comic Sans MS", ui-rounded, cursive;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  background: #e6dcc8;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* The phone column. Full-bleed on mobile, a quiet device frame on desktop. */
+.phone {
+  position: relative;
+  width: 100%;
+  max-width: 430px;
+  height: 100dvh;
+  margin: 0 auto;
+  overflow: hidden;
+  background:
+    radial-gradient(120% 80% at 50% 0%, #f7f0e3 0%, transparent 60%),
+    linear-gradient(180deg, var(--color-parchment) 0%, var(--color-parchment-deep) 100%);
+}
+
+@media (min-width: 640px) {
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background: radial-gradient(circle at 50% 30%, #ece3d1 0%, #d9ccb3 100%);
+  }
+  .phone {
+    height: min(880px, calc(100vh - 48px));
+    border-radius: 44px;
+    box-shadow:
+      0 0 0 10px #2f2721,
+      0 0 0 11px #4a3f36,
+      0 30px 80px -20px rgba(47, 39, 33, 0.45);
+  }
+}

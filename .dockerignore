@@ -1,0 +1,10 @@
+node_modules
+.next
+.data
+.git
+.env
+.env.*
+loci-kit
+.claude
+Dockerfile
+docker-compose.yml
